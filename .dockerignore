@@ -1,0 +1,75 @@
+# Python Document Generator - Docker Ignore File
+
+# Git directory and files
+.git
+.gitignore
+
+# Python cache and compiled files
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Documentation output (generated files)
+test_output/
+short_url_docs/
+short_url_docs_cli/
+docs/_build/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# OS-specific files
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Local configuration
+config.local.json
+local_config.py
+
+# Development dependencies (if not needed in container)
+.mypy_cache/
+.pytype/
+
+# Jupyter notebooks (if not needed)
+*.ipynb
+.ipynb_checkpoints/
+
+# README files (optional - uncomment if you don't want them in the image)
+# README.md
+# PROJECT_SUMMARY.md

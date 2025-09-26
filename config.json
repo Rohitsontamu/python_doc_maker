@@ -1,0 +1,29 @@
+{
+  "project_name": "My Python Project",
+  "project_version": "1.0.0",
+  "project_description": "A sample Python project for documentation generation",
+  "project_author": "Your Name",
+  
+  "output_format": "all",
+  "output_dir": "./docs",
+  
+  "include_private": false,
+  "include_magic_methods": false,
+  "include_inherited": true,
+  "include_source_links": true,
+  "include_type_hints": true,
+  "include_examples": true,
+  "generate_index": true,
+  
+  "exclude_patterns": [
+    "__pycache__",
+    "*.pyc",
+    ".git",
+    ".pytest_cache",
+    "venv",
+    "env",
+    ".venv",
+    "test_*",
+    "*_test.py"
+  ]
+}
